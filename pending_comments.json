@@ -1,11 +1,3 @@
 {
-  "pending": [
-    {
-      "media_id": "17938399560423151",
-      "comment_text": "✅ Correct Answer: B — John Watson\n\n📖 Explanation:\n\nJohn Watson set the record at the 1983 United States Grand Prix West in Long Beach, winning the race after starting from 22nd position on the grid in his McLaren MP4/1C.\n\nHis teammate Niki Lauda started 23rd in the exact same race and finished second, creating the lowest combined starting positions for a 1-2 finish in Formula 1 history.",
-      "scheduled_at": "2026-12-28T14:36:30.803841+00:00",
-      "question_text": "Which driver holds the record for winning a Formula 1 Grand Prix from the lowest starting grid position in F1 history?",
-      "created_at": "2026-12-28T11:36:30.805609+00:00"
-    }
-  ]
+  "pending": []
 }
