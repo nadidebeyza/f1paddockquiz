@@ -1,3 +1,11 @@
 {
-  "pending": []
+  "pending": [
+    {
+      "media_id": "17917674543371172",
+      "comment_text": "✅ Correct Answer: A — Jean-Pierre Jabouille\n\n📖 Explanation:\n\nAt the 1978 United States Grand Prix East at Watkins Glen, Jean-Pierre Jabouille drove the Renault RS01 to a 4th-place finish.\n\nThis marked the historic first time a 1.5-liter turbocharged engine scored points in a Formula 1 World Championship race, ushering in the iconic turbo era.",
+      "scheduled_at": "2026-12-30T19:40:34.326357+00:00",
+      "question_text": "Which driver scored the first World Championship points for a turbocharged engine in Formula 1 history at the 1978 United States Grand Prix East?",
+      "created_at": "2026-12-30T16:40:34.329011+00:00"
+    }
+  ]
 }
